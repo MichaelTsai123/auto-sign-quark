@@ -1,4 +1,14 @@
-# ⭐️ 夸克网盘自动签到
+## 本 fork 差異
+
+- 排程：台北時間每日 03:00、05:00
+- cookie 直接簽到路徑：`quark_cookie_signin.py`
+- auth fallback：401/403/404 時繼續嘗試，不直接中止
+
+  以下為上游原文，保留不改。
+
+  ---
+
+  # ⭐️ 夸克网盘自动签到
 
 ![GitHub stars](https://img.shields.io/github/stars/Liu8Can/Quark_Auot_Check_In) ![GitHub forks](https://img.shields.io/github/forks/Liu8Can/Quark_Auot_Check_In) ![License](https://img.shields.io/github/license/Liu8Can/Quark_Auot_Check_In) ![Last Commit](https://img.shields.io/github/last-commit/Liu8Can/Quark_Auot_Check_In) ![GitHub Actions](https://github.com/Liu8Can/Quark_Auot_Check_In/actions/workflows/quark_signin.yml/badge.svg) ![CI](https://github.com/Liu8Can/Quark_Auot_Check_In/actions/workflows/ci.yml/badge.svg)
 
